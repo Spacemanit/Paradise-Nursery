@@ -1,9 +1,11 @@
 import { useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
+import { useNavigate } from 'react-router-dom'
 import { decrement, increment, removeFromCart } from '../store/CartSlice.jsx'
 
 function CartItem() {
   const dispatch = useDispatch()
+  const navigate = useNavigate()
   const cartItems = useSelector((state) => state.cart.items)
   const items = Object.values(cartItems)
   const totalCount = items.reduce((total, item) => total + item.quantity, 0)

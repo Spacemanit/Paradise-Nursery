@@ -48,8 +48,8 @@ After deploying, enable GitHub Pages for the `gh-pages` branch in repository set
 
 ## Project links
 
-- Live demo: `https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/`
-- GitHub repository: `https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME`
+- Live demo: https://spacemanit.github.io/Paradise-Nursery/
+- GitHub repository: https://github.com/Spacemanit/Paradise-Nursery
 
 ## Screenshots
 
