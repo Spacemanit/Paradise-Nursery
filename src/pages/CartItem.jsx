@@ -1,11 +1,9 @@
 import { useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
-import { useNavigate } from 'react-router-dom'
 import { decrement, increment, removeFromCart } from '../store/CartSlice.jsx'
 
 function CartItem() {
   const dispatch = useDispatch()
-  const navigate = useNavigate()
   const cartItems = useSelector((state) => state.cart.items)
   const items = Object.values(cartItems)
   const totalCount = items.reduce((total, item) => total + item.quantity, 0)
@@ -13,11 +11,7 @@ function CartItem() {
   const [checkoutMessage, setCheckoutMessage] = useState('')
 
   const handleCheckout = () => {
-    setCheckoutMessage('Checkout feature is coming soon!')
-    setTimeout(() => {
-      setCheckoutMessage('')
-      navigate('/products') // Navigate to products or wherever appropriate
-    }, 2000)
+    setCheckoutMessage('Coming Soon')
   }
 
   return (
